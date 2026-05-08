@@ -1,0 +1,451 @@
+:root {
+  --primary-color: #334B35;
+  --secondary-color: #F7C35F;
+  --tertiary-color: #263C28;
+  --padding-overall: 241.13px;
+}
+
+* {
+  /* box-sizing: border-box; */
+}
+
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('fonts/Century-Gothic/centurygothic.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Century Gothic';
+  src: url('fonts/Century-Gothic/centurygothic_bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Livvic';
+  src: url('fonts/Livvic/Livvic-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Mistral';
+  src: url('fonts/Mistral/Mistral-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Johnstown Demo';
+  src: url('fonts/johnstown-demo/JohnstownDemoRegular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+body {
+  background-color: var(--primary-color);
+  font-family: 'Century Gothic', sans-serif;
+  font-size: 18px;
+  color: #FFFFFF;
+  margin: 0;
+  max-width: 1920px;
+  font-weight: 400;
+}
+
+body * {
+  margin: 0;
+}
+
+
+.introduction,
+.home-banner-inner {
+  padding: 0 var(--padding-overall);
+}
+
+ul {
+  list-style-type: none;
+  display: inline;
+  padding-inline-start: 0;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  padding: 33px var(--padding-overall);
+  position: relative;
+  z-index: 99;
+  background-color: var(--primary-color);
+}
+
+.navigation .logo img {
+  width: 197.5px;
+  height: 31px;
+}
+
+.navigation nav ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  /* gap: 50px; */
+  gap: 30px;
+  flex-direction: row;
+  align-items: center;
+}
+
+.navigation nav li.active {
+  font-weight: 700;
+  border-bottom: solid 2px var(--secondary-color);
+}
+
+.navigation nav li a {
+  font-size: 15px;
+  line-height: 30px;
+  letter-spacing: 1%;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #FFFFFF;
+}
+
+.home-banner {
+  position: relative;
+  width: 100%;
+  height: 662px;
+  padding: 168px 0 0 0;
+}
+
+.home-banner .cover-image img {
+  width: 100%;
+  height: 954px;
+  left: 0;
+  position: absolute;
+  top: -125px;
+  z-index: 0;
+}
+
+.home-banner .home-banner-inner {
+  position: relative;
+  z-index: 1;
+  /* height: 844px; */
+}
+
+.home-banner-inner h3 {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 25px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  margin: 0 0 20px;
+}
+
+.home-banner-inner .underline {
+  position: absolute;
+  height: 30px;
+  top: 17px;
+}
+
+.home-banner-inner h1 {
+  font-family: Livvic, sans-serif;
+  font-weight: 700;
+  font-size: 70px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 40px;
+}
+
+.home-banner-inner h1 span {
+  color: var(--secondary-color);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.home-banner-inner h1 span i {
+  left: 756px;
+  position: absolute;
+  top: 20px;
+}
+
+.home-banner-inner h1 span i img {
+  width: 75;
+  height: 62;
+}
+
+.home-banner-inner p {
+  font-family: 'Century Gothic', sans-serif;
+  font-size: 20px;
+  letter-spacing: 0%;
+  max-width: 730px;
+  margin-bottom: 40px;
+}
+
+.btn {
+  height: 61px;
+  opacity: 1;
+  border-radius: 20px;
+  padding: 20px 40px;
+  background-color: var(--secondary-color);
+  color: #1A1A1A;
+  font-size: 15px;
+  text-transform: uppercase;
+  font-family: livvic, sans-serif;
+  font-weight: 500;
+  border: none;
+}
+
+.container {
+  position: relative;
+}
+
+.introduction {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 100px var(--padding-overall);
+  z-index: 1;
+}
+
+.introduction .square {
+  width: 658px;
+  height: 497px;
+  background-color: var(--tertiary-color);
+  position: absolute;
+  top: -1px;
+  left: 0px;
+  z-index: 0;
+}
+
+.introduction .yellow-square {
+  width: 20px;
+  height: 258px;
+  background-color: var(--secondary-color);
+  position: absolute;
+  z-index: 1;
+  top: 473px;
+  left: 220px;
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+}
+
+.introduction .green-square {
+  background-color: #6D8C54;
+  /* width: 428px;
+  height: 140px; */
+  top: 670px;
+  left: 299px;
+  position: absolute;
+  z-index: 4;
+  display: flex;
+  flex-direction: row;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.introduction .green-square img {
+  width: 70px;
+  height: 70px;
+}
+
+.introduction .green-square div {
+  margin: 0 0 0 25px;
+  padding-left: 40px;
+  border-left: solid 1px rgba(255, 255, 255, 0.2);
+  ;
+  display: flex;
+  flex-direction: column;
+}
+
+.introduction .green-square div p:first-child {
+  font-family: 'Mistral', sans-serif;
+  font-size: 40px;
+  margin-bottom: 5px;
+}
+
+.introduction .green-square div p:last-child {
+  font-family: 'Livvic', sans-serif;
+  font-size: 16px;
+}
+
+.introduction .introduction-inner {
+  z-index: 3;
+  display: flex;
+  gap: 100px;
+  margin-bottom: 100px;
+}
+
+.introduction .introduction-inner .intro-cover {
+  border-radius: 10px;
+}
+
+.introduction .introduction-inner .intro-cover img.cover-img {
+  width: 564px;
+  height: 651px;
+}
+
+.introduction .intro-infos {
+  padding: 30px 0 0;
+}
+
+.introduction .intro-infos h3 {
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0%;
+  margin-bottom: 20px;
+  font-weight: 100;
+}
+
+.introduction .intro-infos h1 {
+  font-family: 'Livvic', sans-serif;
+  font-weight: 700;
+  font-size: 50px;
+  line-height: 110%;
+  letter-spacing: 0%;
+  margin-bottom: 40px;
+  max-width: 500px;
+}
+
+.introduction .intro-infos h2 {
+  font-family: 'Livvic', sans-serif;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #F7C35F;
+  margin-bottom: 20px;
+}
+
+.introduction .intro-infos p {
+  font-size: 18px;
+  line-height: 27px;
+  letter-spacing: 0%;
+  margin-bottom: 40px;
+}
+
+.introduction .intro-infos .advantages {
+  display: flex;
+  flex-direction: column;
+}
+
+.introduction .intro-infos .advantages li {
+  font-family: "Livvic", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 27px;
+  letter-spacing: 0%;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.introduction .intro-infos .advantages li::before {
+  content: url('images/symbols_check-circle.svg');
+  display: inline-block;
+  margin-right: 25px;
+  width: 20px;
+  height: 20px;
+}
+
+
+
+.introduction .popular-food {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin: 100px 0;
+  z-index: 4;
+  align-items: center;
+}
+
+.introduction .popular-food h3 {
+  font-size: 30px;
+  margin-bottom: 40px;
+}
+
+.introduction .popular-food h1 {
+  font-family: 'Livvic', sans-serif;
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: 0%;
+  font-size: 50px;
+}
+
+.introduction .popular-food .fruit-items {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  margin: 100px 0 0;
+}
+
+.introduction .popular-food .fruit-items .fruit-item {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  gap: 20px;
+}
+
+.introduction .popular-food .fruit-items .fruit-item img {
+  height: 60px;
+}
+
+.agriculture-bangladesh {
+  background-image: url('images/agriculture-video.png');
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 694px;
+  display: flex;
+}
+
+.agriculture-bangladesh .bangladesh-inner {
+  padding: 0 var(--padding-overall);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 300px;
+  position: relative;
+}
+
+.agriculture-bangladesh .bangladesh-inner h1 {
+  font-family: 'Livvic', sans-serif;
+  font-weight: 700;
+  font-size: 44px;
+  color: #FFFFFF;
+  max-width: 500px;
+}
+
+.agriculture-bangladesh .bangladesh-inner div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.agriculture-bangladesh .bangladesh-inner div img {
+  width: 130px;
+  height: 130px;
+}
+
+/* .agriculture-bangladesh .bangladesh-inner div img:after{
+  content: 'Watch the video';
+  font-family: 'Johnstown Demo', sans-serif;
+  font-size: 30px;
+  color: var(--secondary-color);
+} */
+
+.agriculture-bangladesh .bangladesh-inner div p {
+  content: 'Watch the video';
+  font-family: 'Johnstown Demo', sans-serif;
+  font-size: 20px;
+  color: var(--secondary-color);
+  position: absolute;
+  top: 410px;
+  left: 1130px;
+}
