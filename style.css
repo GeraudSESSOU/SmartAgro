@@ -11,7 +11,7 @@
 
 @font-face {
   font-family: 'Century Gothic';
-  src: url('fonts/Century-Gothic/centurygothic.ttf') format('truetype');
+  src: url('fonts/Century-Gothic/centurygothic.woff') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
@@ -385,10 +385,14 @@ ul {
   width: 100px;
   background: rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 16px;
   gap: 20px;
+}
+
+.introduction .popular-food .fruit-items .fruit-item.active {
+  background-color: var(--secondary-color);
+  color: black;
 }
 
 .introduction .popular-food .fruit-items .fruit-item img {
